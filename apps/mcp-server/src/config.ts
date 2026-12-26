@@ -12,8 +12,8 @@ function parseCsv(value: string | undefined, fallback: string[]): string[] {
 }
 
 export const mcpConfig = {
-  port: Number(process.env.MCP_PORT || 4001),
-  host: process.env.MCP_HOST || '127.0.0.1',
+port: Number(process.env.PORT || process.env.MCP_PORT || 4001),
+  host: process.env.MCP_HOST || '0.0.0.0',
   commerceApiUrl: (process.env.COMMERCE_API_URL || 'http://127.0.0.1:4000').replace(/\/+$/, ''),
   allowedOrigins: parseCsv(process.env.MCP_ALLOWED_ORIGINS, [
     'http://localhost:5173',
