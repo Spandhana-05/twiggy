@@ -1,0 +1,21 @@
+{
+  "name": "@twiggy/commerce-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Twiggy Commerce API — Express backend for catalog, carts, orders, auth, status simulator, and Genie MCP orchestrator.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/db/resetSeed.js",
+    "test": "node --test src/tests/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "zod": "^3.24.2"
+  }
+}
