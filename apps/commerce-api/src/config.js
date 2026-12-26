@@ -15,7 +15,7 @@ function parseCsv(value, fallback) {
 
 export const config = {
   port: Number(process.env.PORT || 4000),
-  host: process.env.HOST || '127.0.0.1',
+  host: process.env.HOST || '0.0.0.0',
   jwtSecret: process.env.JWT_SECRET || 'twiggy-local-dev-secret-do-not-use-in-prod-32ch',
   isDefaultSecret: !process.env.JWT_SECRET,
   tokenTtlSeconds: Number(process.env.TOKEN_TTL_SECONDS || 60 * 60 * 24 * 7),
